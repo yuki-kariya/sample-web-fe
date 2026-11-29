@@ -1,0 +1,13 @@
+logs
+*.log
+npm-debug.log*
+node_modules
+dist
+dist-ssr
+storybook-static
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*storybook.log
