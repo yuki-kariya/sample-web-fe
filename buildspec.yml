@@ -1,0 +1,22 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 22
+    commands:
+      - node -v
+      - npm ci
+  pre_build:
+    commands:
+      - npm run format:check
+      - npm audit
+      - npm audit signature
+  build:
+    commands:
+      - npm run build-storybook
+
+artifacts:
+  base-directory: storybook-static
+  files:
+    - "**/*"

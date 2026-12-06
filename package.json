@@ -14,7 +14,9 @@
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build -o storybook-static",
     "preview-storybook": "vite preview --outDir storybook-static --port 6007",
-    "audit": "npm audit && npm audit signatures"
+    "audit": "npm audit && npm audit signatures",
+    "format": "prettier --write \"**/*.{ts,tsx,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,yml,yaml}\""
   },
   "dependencies": {
     "react": "19.3.1",
@@ -27,6 +29,7 @@
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",
+    "prettier": "3.10.1",
     "storybook": "10.6.8",
     "typescript": "7.0.2",
     "vite": "8.3.8"
