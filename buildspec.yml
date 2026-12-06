@@ -10,8 +10,7 @@ phases:
   pre_build:
     commands:
       - npm run format:check
-      - npm audit
-      - npm audit signature
+      - npm run audit
   build:
     commands:
       - npm run build-storybook
